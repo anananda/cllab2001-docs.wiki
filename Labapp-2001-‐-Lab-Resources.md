@@ -1,12 +1,12 @@
-Welcome to the LabApp2001 Lab Resources Wiki!
+# Welcome to the LabApp2001 Lab Resources Wiki!
 
 
-**Windows VM Access Details:**
+## **Windows VM Access Details:**
 > * > Username
 > * > Password
 
 
-**AppDynamics SaaS Controller:**
+## **AppDynamics SaaS Controller:**
 
 > * > Host
 > * > Account Name
@@ -15,14 +15,9 @@ Welcome to the LabApp2001 Lab Resources Wiki!
 > * > Password
 
 
-**AppDynamics Access Details**
 
- VMs      | RDP Url |Application|
-| ----------- | ----------- |
-| Header      | Title |
-| Paragraph   | First paragraph. <br><br> Second paragraph. |
 
-Lab resources:
+## **Lab Resources:**
 
 |<html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"

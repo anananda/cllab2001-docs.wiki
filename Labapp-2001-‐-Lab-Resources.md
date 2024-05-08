@@ -1,6 +1,21 @@
-Welcome to the cllab2001-docs wiki!
+Welcome to the LabApp2001 Lab Resources Wiki!
 
-AppDynamics Access Details
+
+**Windows VM Access Details:**
+> * > Username
+> * > Password
+
+
+**AppDynamics SaaS Controller:**
+
+> * > Host
+> * > Account Name
+> * > Account Access Key
+> * > Username
+> * > Password
+
+
+**AppDynamics Access Details**
 
  VMs      | RDP Url |Application|
 | ----------- | ----------- |

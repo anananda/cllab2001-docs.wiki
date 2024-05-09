@@ -1,1 +1,1 @@
-Welcome to the cllab2001-docs wiki!
+Welcome to the LabApp 2001 lab resources wiki!

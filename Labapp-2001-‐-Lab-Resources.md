@@ -1,96 +1,107 @@
 # Welcome to the LabApp2001 Lab Resources Wiki!
 
 
-## **Windows VM Access Details:**
-> * > Username
-> * > Password
+## **Windows VM RDP Access Details:**
+> * **Username**: labuser
+> * **Password**: Q34YK-ZyTBhiP-Xe7kVUky
 
 
 ## **AppDynamics SaaS Controller:**
 
-> * > Host
-> * > Account Name
-> * > Account Access Key
-> * > Username
-> * > Password
+> * **Controller URL**: https://cisco-cx-ps-lab.saas.appdynamics.com/controller/
+> * **Host**: cisco-cx-ps-lab.saas.appdynamics.com 
+> * **Account Name**: cisco-cx-ps-lab
+> * **Account Access Key**: 74a7915f-e77a-4bcf-99d7-1e44c524bf7e
+> * **Username**: fso-training@cisco.com
+> * **Password**: cpaVtLjr-WVPanKgrFiqi3.y
 
 
 
 
-## **Lab Resources:**
+## **Resource Assignments for LabApp-2001 Lab Exercises**
 
-|<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:////Users/anananda/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip.htm">
-<link rel=File-List
-href="file:////Users/anananda/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip_filelist.xml">
-<style>
-<!--table
-	{mso-displayed-decimal-separator:"\.";
-	mso-displayed-thousand-separator:"\,";}
-@page
-	{margin:.75in .7in .75in .7in;
-	mso-header-margin:.3in;
-	mso-footer-margin:.3in;}
-tr
-	{mso-height-source:auto;}
-col
-	{mso-width-source:auto;}
-br
-	{mso-data-placement:same-cell;}
-td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
-	mso-ignore:padding;
-	color:black;
-	font-size:12.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:"Aptos Narrow", sans-serif;
-	mso-font-charset:0;
-	mso-number-format:General;
-	text-align:general;
-	vertical-align:bottom;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;
-	mso-protection:locked visible;
-	white-space:nowrap;
-	mso-rotate:0;}
-.xl63
-	{border:.5pt solid windowtext;}
--->
-</style>
-</head>
-
-<body link="#467886" vlink="#96607D">
-
-
-VMs | RDP URL | Application Name | Application URL |  
--- | -- | -- | -- | --
-test1 | test | test | test |  
-  |   |   |   |  
-  |   |   |   |  
-  |   |   |   |  
-  |   |   |   |  
-  |   |   |   |  
-  |   |   |   |  
-  |   |   |   |  
-  |   |   |   |  
-  |   |   |   |  
+VM   Assignment | RDP URL for VM   Access | AppDynamics APM   Application | Application   Access URL
+-- | -- | -- | --
+VM-1 | https://bst-b1b10335-1b69-4642-800d-a2bc50100f6a.bastion.azure.com/api/shareable-url/92fd13ed-2997-470b-a9c1-b6741f9fe6d2 | nopcommerce-app1 | vm-labapp-tmp2.eastus.cloudapp.azure.com
+VM-2 |   | nopcommerce-app2 |  
+VM-3 |   | nopcommerce-app3 |  
+VM-4 |   | nopcommerce-app4 |  
+VM-5 |   | nopcommerce-app5 |  
+VM-6 |   | nopcommerce-app6 |  
+VM-7 |   | nopcommerce-app7 |  
+VM-8 |   | nopcommerce-app8 |  
+VM-9 |   | nopcommerce-app9 |  
+VM-10 |   | nopcommerce-app10 |  
+VM-11 |   | nopcommerce-app11 |  
+VM-12 |   | nopcommerce-app12 |  
+VM-13 |   | nopcommerce-app13 |  
+VM-14 |   | nopcommerce-app14 |  
+VM-15 |   | nopcommerce-app15 |  
 
 
 
-</body>
 
-</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -2,18 +2,18 @@
 
 
 ## **Windows VM RDP Access Details:**
-> * **Username**: labuser
-> * **Password**: Q34YK-ZyTBhiP-Xe7kVUky
+> * **Username**: `labuser`
+> * **Password**: `Q34YK-ZyTBhiP-Xe7kVUky`
 
 
 ## **AppDynamics SaaS Controller:**
 
-> * **Controller URL**: https://cisco-cx-ps-lab.saas.appdynamics.com/controller/
-> * **Host**: cisco-cx-ps-lab.saas.appdynamics.com 
-> * **Account Name**: cisco-cx-ps-lab
-> * **Account Access Key**: 74a7915f-e77a-4bcf-99d7-1e44c524bf7e
-> * **Username**: fso-training@cisco.com
-> * **Password**: cpaVtLjr-WVPanKgrFiqi3.y
+> * **Controller URL**: `https://cisco-cx-ps-lab.saas.appdynamics.com/controller/`
+> * **Host**: `cisco-cx-ps-lab.saas.appdynamics.com`
+> * **Account Name**: `cisco-cx-ps-lab`
+> * **Account Access Key**: `74a7915f-e77a-4bcf-99d7-1e44c524bf7e`
+> * **Username**: `fso-training@cisco.com`
+> * **Password**: `cpaVtLjr-WVPanKgrFiqi3.y`
 
 
 

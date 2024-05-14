@@ -22,7 +22,7 @@
 
 VM   Assignment | RDP URL for VM   Access | AppDynamics APM   Application | Application   Access URL
 -- | -- | -- | --
-VM-1 | https://bst-b1b10335-1b69-4642-800d-a2bc50100f6a.bastion.azure.com/api/shareable-url/92fd13ed-2997-470b-a9c1-b6741f9fe6d2 | nopcommerce-app1 | vm-labapp-tmp2.eastus.cloudapp.azure.com
+VM-1 | https://bst-b1b10335-1b69-4642-800d-a2bc50100f6a.bastion.azure.com/api/shareable-url/92fd13ed-2997-470b-a9c1-b6741f9fe6d2 | nopcommerce-app1 | http://vm-labapp-tmp2.eastus.cloudapp.azure.com
 VM-2 |   | nopcommerce-app2 |  
 VM-3 |   | nopcommerce-app3 |  
 VM-4 |   | nopcommerce-app4 |  

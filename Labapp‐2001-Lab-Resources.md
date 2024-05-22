@@ -1,4 +1,4 @@
-# Welcome to the LabApp2001 Lab Resources Wiki!
+# Welcome to the LABAPP-2001 Lab Resources Wiki!
 
 
 ## **Windows VM RDP Access Details:**

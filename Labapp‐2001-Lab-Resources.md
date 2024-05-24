@@ -20,7 +20,7 @@
 
 ## **Resource Assignments for LabApp-2001 Lab Exercises**
 
-VM   Assignment No. | RDP URL for VM   Access | AppDynamics APM   Application | Application   Access URL
+VM/Pod   Assignment No. | RDP URL for VM   Access | AppDynamics APM   Application | Application   Access URL
 -- | -- | -- | --
 1 | https://bst-b1b10335-1b69-4642-800d-a2bc50100f6a.bastion.azure.com/api/shareable-url/92fd13ed-2997-470b-a9c1-b6741f9fe6d2 | nopcommerce-app1 | http://vm-labapp-tmp2.eastus.cloudapp.azure.com
 2 |   | nopcommerce-app2 |  

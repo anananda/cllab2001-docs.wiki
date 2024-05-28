@@ -8,7 +8,7 @@
 
 ## **AppDynamics SaaS Controller Access Details:**
 
-
+> * **Controller URL**: https://cisco-cx-ps-lab.saas.appdynamics.com/controller/
 > * **Host**: `cisco-cx-ps-lab.saas.appdynamics.com`
 > * **Account Name**: `cisco-cx-ps-lab`
 > * **Account Access Key**: `f4b0cb64-076b-443e-bcfe-ef53a998958f`

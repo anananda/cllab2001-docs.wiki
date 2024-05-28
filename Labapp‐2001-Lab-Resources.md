@@ -16,6 +16,10 @@
 > * **Password**: `tD4PV9V4XAnOx5Pr#`
 
 
+## **nopCommerce UI Admin Credentials:**
+
+> * **Admin user email**: `admin@labapp2001.com`
+> * **Password**: `C!sc0123`
 
 
 ## **Resource Assignments for LabApp-2001 Lab Exercises**

@@ -24,7 +24,7 @@
 
 ## **Resource Assignments for LabApp-2001 Lab Exercises**
 
-
+Note: Choose the VM and relevant details based on the pod number assigned to your workstation on the WIL assist page.
 
 
 VM/Pod   Assignment No | VM Name | RDP URL for   nopCommerce VM Access | AppDynamics APM   Application | nopCommerce   Application Access URL

@@ -30,7 +30,7 @@ Note: Based on the pod number assigned to your workstation on the WIL assist pag
 
 VM/Pod   Assignment No | VM Name | RDP URL for   nopCommerce VM Access | AppDynamics APM   Application | nopCommerce   Application Access URL
 -- | -- | -- | -- | --
-1 | labapp-vm-1 | https://bst-b1b10335-1b69-4642-800d-a2bc50100f6a.bastion.azure.com/api/shareable-url/8ee8ca47-fa76-4905-87d4-4b061e632508 | nopcommerce-app-1 | labapp-1.eastus.cloudapp.azure.com
+1 | labapp-vm-1 | https://bst-b1b10335-1b69-4642-800d-a2bc50100f6a.bastion.azure.com/api/shareable-url/5b7c07c5-8287-44f1-bc8b-807021370c8a | nopcommerce-app-1 | labapp-1.eastus.cloudapp.azure.com
 2 | labapp-vm-2 | https://bst-b1b10335-1b69-4642-800d-a2bc50100f6a.bastion.azure.com/api/shareable-url/8bb05ad2-9e07-45d7-8e8a-0df90c8ff3d1 | nopcommerce-app-2 | labapp-2.eastus.cloudapp.azure.com
 3 | labapp-vm-3 | https://bst-b1b10335-1b69-4642-800d-a2bc50100f6a.bastion.azure.com/api/shareable-url/49ae8b61-1bb4-4eef-bed2-879cb4278458 | nopcommerce-app-3 | labapp-3.eastus.cloudapp.azure.com
 4 | labapp-vm-4 | https://bst-b1b10335-1b69-4642-800d-a2bc50100f6a.bastion.azure.com/api/shareable-url/0102de7b-cd02-4305-bf72-731401172840 | nopcommerce-app-4 | labapp-4.eastus.cloudapp.azure.com
